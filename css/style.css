@@ -49,3 +49,50 @@ img{
     max-width: 100%;
     height: auto;
 }
+
+/* Header  */
+
+header{
+    width: min(100% - 40px,var(--container-width));
+    margin-inline: auto;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+.logo{
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--primary-color);
+    letter-spacing: -0.5px;
+}
+.navbar ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.navbar a{
+    position: relative;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--secondary-color);
+    transition: all 0.3s ease;
+}
+.navbar a:hover{
+    color: var(--primary-color);
+}
+
+.navbar a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+.navbar a:hover::after{
+    width: 100%;
+}
