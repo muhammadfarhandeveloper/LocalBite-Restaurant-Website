@@ -40,6 +40,26 @@
         max-width: 700px;
         margin-inline: auto;
     }
+    /* Food Carousel Slider - sf  */
+       section[aria-labelledby="carousel-title"] {
+        padding: 50px 20px;
+    }
+
+    #carousel-title {
+        font-size: 1.8rem;
+    }
+
+    .carousel {
+        gap: 18px;
+    }
+
+    .carousel article {
+        flex: 0 0 240px;
+    }
+
+    .carousel img {
+        height: 190px;
+    }
 }
 
 /* Mobile Responsive */
@@ -74,6 +94,25 @@
      .hero-content > div:last-child {
         display: flex;
         gap: 15px;
+    }
+
+    /* Food Carousel Slider -sf */
+    section[aria-labelledby="carousel-title"] {
+        padding: 10px 20px;
+    }
+     #carousel-title {
+        font-size: 1.5rem;
+    }
+    .carousel article {
+        flex: 0 0 85%;
+    }
+
+    .carousel img {
+        height: 210px;
+    }
+
+    .slider-buttons button {
+        padding: 9px 17px;
     }
 
 }

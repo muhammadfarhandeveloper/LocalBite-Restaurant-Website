@@ -182,4 +182,102 @@ header{
     color: var(--light-text);
 }
 
+/* Food Carousel Slider  -sf*/
 
+section[aria-labelledby="carousel-title"]{
+    padding: 20px 5%;
+    background-color: var(--section-bg);
+    text-align: center;
+    position: relative;
+}
+
+section[aria-labelledby="carousel-title"] header{
+    margin-bottom: 35px;
+}
+#carousel-title{
+    margin: 0 0 10px;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+section[aria-labelledby="carousel-title"] p{
+    margin: 0;
+    color: var(--muted-color);
+    font-size: clamp(0.9rem,5vw,1rem);
+}
+
+.carousel{
+    position: relative;
+    width: min(100% - 40px, var(--container-width));
+    margin: 0 auto;
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px 5px 75px;
+    scrollbar-width: none;
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+.carousel article {
+    flex: 0 0 270px;
+    background-color: var(--white-color);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+    
+}
+.carousel article:hover{
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-md);
+}
+.carousel figure{
+    margin: 0;
+}
+.carousel img{
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+.carousel article:hover img{
+    transform: scale(1.05);
+}
+.carousel figcaption{
+    padding: 18px 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    background-color: var(--white-color);
+}
+
+.slider-buttons{
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.slider-buttons button {
+    border: none;
+    outline: none;
+    padding: 11px 22px;
+    border-radius: var(--radius-sm);
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    font-size: clamp(0.85rem,5vw,1rem);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.slider-buttons button:hover{
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+.slider-buttons button:active{
+    transform: scale(0.95);
+}
