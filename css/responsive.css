@@ -60,6 +60,22 @@
     .carousel img {
         height: 190px;
     }
+    /* Featured Dishes Section -sf */
+    section[aria-labelledby="featured-dishes-title"] {
+        padding: 50px 20px;
+    }
+      #featured-title {
+        font-size: 1.9rem;
+    }
+    .featured-disches-content {
+        width: 100%;
+        grid-template-columns: repeat(auto-fit,minmax(240px, 1fr));
+        gap: 20px;
+    }
+    .featured-disches-content img {
+        height: 200px;
+    }
+    
 }
 
 /* Mobile Responsive */
@@ -113,6 +129,22 @@
 
     .slider-buttons button {
         padding: 9px 17px;
+    }
+
+    /* Featured Dishes Section -sf */
+    #featured-title {
+        font-size: 1.6rem;
+    }
+    .featured-disches-content {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .featured-disches-content img {
+        height: 210px;
+    }
+    .featured-disches-content .dishes-card-content {
+        padding: 15px;
     }
 
 }
